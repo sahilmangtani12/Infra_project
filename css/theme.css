@@ -1,0 +1,14 @@
+/* Change the site colours here */
+:root {
+  color-scheme: dark;
+  --main: #34206b;
+  --accent: #b9a1ff;
+  --lite: #d3c4ff;
+  --on: #1c1040;
+  --bg: color-mix(in srgb, var(--main) 30%, #07080a);
+  --card: color-mix(in srgb, var(--main) 50%, #0b0c10);
+  --ink: #eceef2;
+  --mute: #b0b5c0;
+  --line: color-mix(in srgb, var(--main) 55%, #777);
+  --head: var(--lite);
+}
